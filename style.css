@@ -1,0 +1,139 @@
+/* Style général */
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+}
+
+/* Grand cadre contenant toute la page */
+#container {
+    width: 740px;
+    margin: 55px auto;
+    padding-top: 50px;
+    padding-bottom: 10px;
+    border: 1px solid #e5e5e5;
+    box-sizing: border-box;
+}
+
+/* Tableau */
+#table1 {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+/* En-tête bleu */
+#table1 th {
+    background-color: #0786B5;
+    color: white;
+    border: 1px solid #ddd;
+    padding: 9px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Cellules */
+#table1 td {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 9px;
+    font-size: 14px;
+}
+
+/* Largeurs des colonnes */
+#table1 th:nth-child(1),
+#table1 td:nth-child(1) {
+    width: 11%;
+}
+
+#table1 th:nth-child(2),
+#table1 td:nth-child(2) {
+    width: 39%;
+}
+
+#table1 th:nth-child(3),
+#table1 td:nth-child(3) {
+    width: 39%;
+}
+
+#table1 th:nth-child(4),
+#table1 td:nth-child(4) {
+    width: 11%;
+}
+
+/* Lignes */
+.row {
+    background-color: white;
+}
+
+/* Colonnes numériques */
+.col_number {
+    text-align: center;
+}
+
+/* Colonnes texte */
+.col_text {
+    text-align: left;
+}
+
+/* Espace résumant le contenu du tableau */
+#resume {
+    display: flex;
+    width: 100%;
+    background-color: #EEEEEE;
+    border: 1px solid #ddd;
+    box-sizing: border-box;
+}
+
+/* Nombre de lignes et total des points */
+#resume p {
+    width: 50%;
+    margin: 0;
+    padding: 10px;
+    box-sizing: border-box;
+    font-size: 13px;
+}
+
+/* Nombre de lignes à gauche */
+#p1 {
+    text-align: left;
+}
+
+/* Total des points à droite */
+#p3 {
+    text-align: right;
+}
+
+/* Boutons dans le grand cadre */
+.buttons {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+    text-align: right;
+}
+
+/* Style des boutons */
+.buttons a {
+    display: inline-block;
+    padding: 9px 10px;
+    margin-left: 5px;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Console Tableau */
+.buttons a:nth-child(1) {
+    background-color: #bd9200;
+}
+
+/* Supprimer */
+.buttons a:nth-child(2) {
+    background-color: #e52323;
+}
+
+/* Ajouter */
+.buttons a:nth-child(3) {
+    background-color: #20a83b;
+}
